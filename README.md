@@ -4,6 +4,12 @@ This repository tests an agentic development workflow in Claude Code. An orchest
 
 The case study is a small payments API in .NET 10: create a payment with an alternative payment method (iDEAL or Klarna), receive a redirect URL, and receive signed provider webhooks that change the payment status. The API is a learning and testing project. It is **not production-ready**.
 
+## DEV.BG talk
+
+I used this payments API in my 3 December 2026 talk for the DEV.BG .NET user group, **Can You Trust Code You Didn’t Write? AI Agents, Checks and a .NET API**. I walked through defects from the agent runs, the checks that caught them, and the ones that slipped through.
+
+[Presentation (PDF)](can-you-trust-code-you-didnt-write.pdf) · [Event and agenda](https://dev.bg/event/can-you-trust-code-you-didnt-write-ai-agents-checks-and-a-net-api/)
+
 ## Status
 
 | Spec | Description | Status |
